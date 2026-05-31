@@ -37,3 +37,18 @@ elif units > 100 and units < 200:
 elif units > 200:
     bill = units*8.45 + 75
     print(bill)
+
+
+
+# task 3
+
+# Write a program to select a ride according to your preference. The ride is divided into two major categories:
+# 1. Bike 2. Car And further, bikes and cars are divided into 2 subcategories. To give the user better selection options.
+
+vehicle1 = input("what vehicle would be your preference, bike or car: ")
+if vehicle1 == "bike":
+    bike1 = input("what type of bike do u want: ")
+    print(bike1)
+elif vehicle1 == "car":
+    car1 = input("what type of car do u want: ")
+    print(car1)
